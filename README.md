@@ -1,5 +1,14 @@
 # DataMorph AI
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | Full-stack workspace for document ingestion, data cleaning, AI-assisted analytics and report generation. |
+| **Stack** | React, TypeScript, FastAPI, Python, Gemini, Pandas |
+| **Quick note** | Run the backend and frontend separately; see the API and quick-start sections below. |
+
+
 A full-stack workspace for document processing, data analysis and reporting.
 
 [Quick start](#quick-start) · [Developer profile](https://github.com/vitesh9876)
