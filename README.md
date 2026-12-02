@@ -1,8 +1,12 @@
+# DataMorph AI
+
+A full-stack workspace for document processing, data analysis and reporting.
+
+[Quick start](#quick-start) · [Developer profile](https://github.com/vitesh9876)
+
+---
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/vitesh9876/DataMorph-AI/main/docs/readme-hero.svg" width="100%" alt="DataMorph AI"/>
-
-### Transform messy files into structured data, AI insights & reports.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -15,7 +19,7 @@
 
 ---
 
-## ⚡ What is DataMorph AI?
+## What is DataMorph AI?
 
 **DataMorph AI** is a full-stack intelligent data workspace that turns documents and datasets into **clean, analyzable and report-ready information**.
 
@@ -23,7 +27,7 @@
 
 Supports **PDF, XLSX, CSV, DOCX, PPTX, JSON, XML and TXT**.
 
-## ✨ Core Features
+## Core Features
 
 | Feature | Description |
 |---|---|
@@ -35,15 +39,15 @@ Supports **PDF, XLSX, CSV, DOCX, PPTX, JSON, XML and TXT**.
 | 📑 Report generation | Export insights to PDF, DOCX, PPTX, XLSX & HTML |
 | 🔌 API-first | FastAPI backend with versioned REST endpoints |
 
-## 🔄 Processing Flow
+## Processing Flow
 
 <img src="https://raw.githubusercontent.com/vitesh9876/DataMorph-AI/main/docs/processing-flow-final.svg" width="100%" alt="DataMorph AI processing flow"/>
 
-## 🏗️ Architecture
+## Architecture
 
 <img src="https://raw.githubusercontent.com/vitesh9876/DataMorph-AI/main/docs/readme-pipeline.svg" width="100%" alt="DataMorph AI architecture"/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend:** React 19 · TypeScript · Vite · Tailwind CSS · Recharts · Framer Motion
 
@@ -53,7 +57,7 @@ Supports **PDF, XLSX, CSV, DOCX, PPTX, JSON, XML and TXT**.
 
 **Document Processing:** PyMuPDF · pdfplumber · python-docx · python-pptx · openpyxl · ReportLab
 
-## 🔌 API
+## API
 
 | Endpoint | Purpose |
 |---|---|
@@ -65,7 +69,7 @@ Supports **PDF, XLSX, CSV, DOCX, PPTX, JSON, XML and TXT**.
 | `POST /api/v1/ml/{file_id}/forecast` | Generate forecasts |
 | `POST /api/v1/reports/generate` | Generate reports |
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 git clone https://github.com/vitesh9876/DataMorph-AI.git
@@ -86,7 +90,7 @@ npm run dev
 
 Frontend: `http://localhost:5173` · API Docs: `http://localhost:8000/docs`
 
-## 📁 Structure
+## Structure
 
 ```text
 DataMorph-AI/
@@ -97,7 +101,7 @@ DataMorph-AI/
 └── README.md
 ```
 
-## 🎯 Engineering Highlights
+## Engineering Highlights
 
 **Document Engineering** · extraction from heterogeneous formats  
 **Data Engineering** · cleaning, normalization & structuring  
@@ -106,7 +110,7 @@ DataMorph-AI/
 **Full Stack** · React + FastAPI + database + REST APIs  
 **Reporting Automation** · multi-format business reports
 
-## 🧪 Testing
+## Testing
 
 ```bash
 cd backend
